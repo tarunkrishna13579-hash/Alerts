@@ -185,9 +185,9 @@
 "url": "https://usijobs.deloitte.com/en_US/careersUSI"
 },
 "Docusign": {
-"tried": 1796226052.9537997,
+"tried": 1796312457.2509053,
 "type": "none",
-"why": "HTTP 429; host deferred for 16s x9, HTTP 422 x9, 'jobs' x1"
+"why": "HTTP 422 x13, HTTP 429; host deferred for 16s x5, 'jobs' x1"
 },
 "DrawinBox": {
 "tried": 1796280052.0898285,
