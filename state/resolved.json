@@ -38,9 +38,9 @@
 "web": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus"
 },
 "Akamai": {
-"tried": 1798479002.042571,
+"tried": 1798583022.2297428,
 "type": "none",
-"why": "HTTP 422 x6, HTTP 429; host deferred for 16s x3, HTTP 403 x1"
+"why": "HTTP 422 x5, HTTP 429; host deferred for 16s x4, HTTP 403 x1"
 },
 "Amazon": {
 "desc": [
@@ -185,12 +185,12 @@
 "url": "https://usijobs.deloitte.com/en_US/careersUSI"
 },
 "Docusign": {
-"tried": 1798479002.042571,
+"tried": 1798583022.2297428,
 "type": "none",
 "why": "HTTP 422 x10, HTTP 429; host deferred for 16s x8, 'jobs' x1"
 },
 "DrawinBox": {
-"tried": 1798479002.042571,
+"tried": 1798583022.2297428,
 "type": "none",
 "why": "no job feed found on its career page"
 },
@@ -305,9 +305,9 @@
 "type": "greenhouse"
 },
 "Informatica": {
-"tried": 1798479002.042571,
+"tried": 1798583022.2297428,
 "type": "none",
-"why": "HTTP 422 x5, HTTP 429; host deferred for 16s x3, HTTP 401 x1"
+"why": "HTTP 429; host deferred for 16s x5, HTTP 422 x3, HTTP 401 x1"
 },
 "Infosys Finacle": {
 "tried": 1798506753.08353,
@@ -320,7 +320,7 @@
 "web": "https://intel.wd1.myworkdayjobs.com/en-US/External"
 },
 "Intuit": {
-"tried": 1798479002.042571,
+"tried": 1798583022.2297428,
 "type": "none",
 "why": "job pages carry no JobPosting data x1"
 },
@@ -345,7 +345,7 @@
 "why": "fewer than 3 job links x1"
 },
 "Mahindra Group": {
-"tried": 1798479002.042571,
+"tried": 1798583022.2297428,
 "type": "none",
 "why": "fewer than 3 job links x1"
 },
@@ -405,9 +405,9 @@
 "why": "fewer than 3 job links x1"
 },
 "Nutanix": {
-"tried": 1798479002.042571,
+"tried": 1798583022.2297428,
 "type": "none",
-"why": "HTTP 422 x13, HTTP 429; host deferred for 16s x9, HTTP 401 x5"
+"why": "HTTP 429; host deferred for 16s x12, HTTP 422 x12, HTTP 401 x3"
 },
 "Okta": {
 "board": "okta",
@@ -439,9 +439,9 @@
 "type": "lever"
 },
 "Pegasystems": {
-"tried": 1798479002.042571,
+"tried": 1798583022.2297428,
 "type": "none",
-"why": "HTTP 422 x18, HTTP 429; host deferred for 16s x9, fewer than 3 job links x1"
+"why": "HTTP 422 x14, HTTP 429; host deferred for 16s x13, job pages carry no JobPosting data x1"
 },
 "Publicis Sapient": {
 "sitemaps": [
@@ -485,7 +485,7 @@
 "type": "greenhouse"
 },
 "SAP": {
-"tried": 1798479002.042571,
+"tried": 1798583022.2297428,
 "type": "none",
 "why": "fewer than 3 job links x1, job pages carry no JobPosting data x1"
 },
@@ -500,7 +500,7 @@
 "web": "https://sec.wd3.myworkdayjobs.com/en-US/Samsung_Careers"
 },
 "ServiceNow": {
-"tried": 1798479002.042571,
+"tried": 1798583022.2297428,
 "type": "none",
 "why": "fewer than 3 job links x1, job pages carry no JobPosting data x1"
 },
@@ -594,9 +594,9 @@
 "type": "smartrecruiters"
 },
 "Walmart Global Tech": {
-"tried": 1798479002.042571,
+"tried": 1798583022.2297428,
 "type": "none",
-"why": "HTTP 422 x22, HTTP 429; host deferred for 16s x5, job pages carry no JobPosting data x1"
+"why": "HTTP 422 x14, HTTP 429; host deferred for 16s x13, job pages carry no JobPosting data x1"
 },
 "Wells Fargo": {
 "sitemaps": [
@@ -605,7 +605,7 @@
 "type": "sitemap"
 },
 "Wissen Technology Services": {
-"tried": 1798479002.042571,
+"tried": 1798583022.2297428,
 "type": "none",
 "why": "HTTP 404 x1"
 },
