@@ -15,7 +15,7 @@
 "web": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers"
 },
 "Accolite / Bounteous": {
-"tried": 1798624636.6978374,
+"tried": 1798713605.5577495,
 "type": "none",
 "why": "fewer than 3 job links x1"
 },
@@ -129,7 +129,7 @@
 "web": "https://blackrock.wd1.myworkdayjobs.com/en-US/BlackRock_Professional"
 },
 "Booking.com": {
-"tried": 1798624636.6978374,
+"tried": 1798713605.5577495,
 "type": "none",
 "why": "no job feed found on its career page"
 },
@@ -174,9 +174,9 @@
 "type": "oraclehcm"
 },
 "Deloitte Global": {
-"tried": 1798624636.6978374,
+"tried": 1798713605.5577495,
 "type": "none",
-"why": "fewer than 3 job links x1"
+"why": "HTTP 404 x1"
 },
 "Deloitte USI": {
 "link": "/jobdetail|/job-detail|/jobs/view",
@@ -277,7 +277,7 @@
 "type": "greenhouse"
 },
 "HCLTech": {
-"tried": 1798624636.6978374,
+"tried": 1798713605.5577495,
 "type": "none",
 "why": "fewer than 3 job links x1"
 },
@@ -330,7 +330,7 @@
 "type": "oraclehcm"
 },
 "Juspay": {
-"tried": 1798624636.6978374,
+"tried": 1798713605.5577495,
 "type": "none",
 "why": "string indices must be integers, not 'str' x1, 'jobs' x1, fewer than 3 job links x1"
 },
@@ -350,7 +350,7 @@
 "why": "fewer than 3 job links x1"
 },
 "MakeMyTrip": {
-"tried": 1798624636.6978374,
+"tried": 1798713605.5577495,
 "type": "none",
 "why": "fewer than 3 job links x1"
 },
@@ -360,7 +360,7 @@
 "web": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers"
 },
 "Media.net": {
-"tried": 1798624636.6978374,
+"tried": 1798713605.5577495,
 "type": "none",
 "why": "HTTP 404 x1"
 },
@@ -379,7 +379,7 @@
 "type": "eightfold"
 },
 "Myntra": {
-"tried": 1798624636.6978374,
+"tried": 1798713605.5577495,
 "type": "none",
 "why": "fewer than 3 job links x1"
 },
@@ -414,7 +414,7 @@
 "type": "greenhouse"
 },
 "Ola Cabs": {
-"tried": 1798624636.6978374,
+"tried": 1798713605.5577495,
 "type": "none",
 "why": "HTTP 403 x1"
 },
@@ -476,7 +476,7 @@
 "type": "greenhouse"
 },
 "Rippling": {
-"tried": 1798624636.6978374,
+"tried": 1798713605.5577495,
 "type": "none",
 "why": "JSONDecodeError x1, job pages carry no JobPosting data x1"
 },
@@ -614,12 +614,12 @@
 "type": "lever"
 },
 "Zoho": {
-"tried": 1798624636.6978374,
+"tried": 1798713605.5577495,
 "type": "none",
 "why": "fewer than 3 job links x1"
 },
 "Zomato": {
-"tried": 1798624636.6978374,
+"tried": 1798713605.5577495,
 "type": "none",
 "why": "string indices must be integers, not 'str' x1, 'jobs' x1, HTTP 404 x1"
 },
