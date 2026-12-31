@@ -1,11 +1,11 @@
 {
 "ADP": {
-"tried": 1798598975.0930283,
+"tried": 1798686578.9402966,
 "type": "none",
 "why": "job pages carry no JobPosting data x1"
 },
 "AMD": {
-"tried": 1798598975.0930283,
+"tried": 1798686578.9402966,
 "type": "none",
 "why": "HTTP 422 x5, HTTP 429; host deferred for 16s x4, timeout x1"
 },
@@ -71,12 +71,12 @@
 "url": "https://www.amazon.jobs/en/search.json?base_query=java&loc_query=India&country=IND&sort=recent&offset={offset}&result_limit=100"
 },
 "American Express": {
-"tried": 1798598975.0930283,
+"tried": 1798686578.9402966,
 "type": "none",
 "why": "fewer than 3 job links x1"
 },
 "Ascendion": {
-"tried": 1798598975.0930283,
+"tried": 1798686578.9402966,
 "type": "none",
 "why": "fewer than 3 job links x1"
 },
@@ -199,12 +199,12 @@
 "type": "greenhouse"
 },
 "EPAM Systems": {
-"tried": 1798598975.0930283,
+"tried": 1798686578.9402966,
 "type": "none",
 "why": "HTTP 403 x1"
 },
 "EY GDS": {
-"tried": 1798598975.0930283,
+"tried": 1798686578.9402966,
 "type": "none",
 "why": "fewer than 3 job links x1"
 },
@@ -232,7 +232,7 @@
 "web": "https://finastra.wd3.myworkdayjobs.com/en-US/FINC"
 },
 "Flipkart": {
-"tried": 1798598975.0930283,
+"tried": 1798686578.9402966,
 "type": "none",
 "why": "fewer than 3 job links x1"
 },
@@ -241,7 +241,7 @@
 "type": "smartrecruiters"
 },
 "Goldman Sachs": {
-"tried": 1798598975.0930283,
+"tried": 1798686578.9402966,
 "type": "none",
 "why": "HTTP 404 x1"
 },
@@ -310,7 +310,7 @@
 "why": "HTTP 429; host deferred for 16s x5, HTTP 422 x3, HTTP 401 x1"
 },
 "Infosys Finacle": {
-"tried": 1798598975.0930283,
+"tried": 1798686578.9402966,
 "type": "none",
 "why": "HTTP 403 x1"
 },
@@ -340,7 +340,7 @@
 "web": "https://lowes.wd5.myworkdayjobs.com/en-US/LWS_External_CS"
 },
 "Mahindra Comviva": {
-"tried": 1798598975.0930283,
+"tried": 1798686578.9402966,
 "type": "none",
 "why": "fewer than 3 job links x1"
 },
@@ -369,7 +369,7 @@
 "type": "lever"
 },
 "Microsoft": {
-"tried": 1798598975.0930283,
+"tried": 1798686578.9402966,
 "type": "none",
 "why": "HTTP 404 x1"
 },
@@ -510,7 +510,7 @@
 "why": "JSONDecodeError x1, fewer than 3 job links x1"
 },
 "Siemens": {
-"tried": 1798598975.0930283,
+"tried": 1798686578.9402966,
 "type": "none",
 "why": "fewer than 3 job links x1, job pages carry no JobPosting data x1"
 },
